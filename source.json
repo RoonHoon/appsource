@@ -1,6 +1,6 @@
 {
   "name": "💗夜凤凰💗软件源",
-  "message": "欢迎来到夜凤凰软件源\n\n有问题找源主。",
+  "message": "欢迎来到💗夜凤凰💗软件源\n\n软件、游戏、工具、插件都在下面。",
   "identifier": "com.yehuang.source",
   "sourceURL": "https://roonhoon.github.io/appsource/source.json",
   "sourceicon": "https://roonhoon.github.io/appsource/icon.jpg",
@@ -8,17 +8,43 @@
   "unlockURL": "",
   "apps": [
     {
-      "name": "示例应用",
+      "name": "‼️公告‼️",
       "type": 0,
       "version": "1.0.0",
-      "versionDate": "2026-12-07T12:00:00+08:00",
-      "versionDescription": "第一行介绍\n第二行介绍\n第三行介绍",
+      "versionDate": "2026-12-07T00:00:00+08:00",
+      "versionDescription": "欢迎来到💗夜凤凰💗软件源\n\n本页只放公告。\n下面的「软件」「游戏」是分类。",
       "lock": "0",
-      "downloadURL": "https://roonhoon.github.io/appsource/ipa/示例应用.ipa",
+      "downloadURL": "",
       "isLanZouCloud": "0",
-      "iconURL": "https://roonhoon.github.io/appsource/icon/示例应用.png",
-      "tintColor": "#3B82F6",
-      "size": "10485760"
+      "iconURL": "https://roonhoon.github.io/appsource/icon.jpg",
+      "tintColor": "#7C6BB0",
+      "size": "0"
+    },
+    {
+      "name": "示例软件 · 放到这里",
+      "type": 1,
+      "version": "1.0.0",
+      "versionDate": "2026-12-07T00:00:00+08:00",
+      "versionDescription": "这一组的 type 是 1。\n把你自己的软件放进来，改名字和下载地址就行。",
+      "lock": "0",
+      "downloadURL": "",
+      "isLanZouCloud": "0",
+      "iconURL": "https://roonhoon.github.io/appsource/icon.jpg",
+      "tintColor": "#7C6BB0",
+      "size": "0"
+    },
+    {
+      "name": "示例游戏 · 放到这里",
+      "type": 2,
+      "version": "1.0.0",
+      "versionDate": "2026-12-07T00:00:00+08:00",
+      "versionDescription": "这一组的 type 是 2。\n游戏全部用 2，会自动归到游戏分类。",
+      "lock": "0",
+      "downloadURL": "",
+      "isLanZouCloud": "0",
+      "iconURL": "https://roonhoon.github.io/appsource/icon.jpg",
+      "tintColor": "#7C6BB0",
+      "size": "0"
     }
   ]
 }
