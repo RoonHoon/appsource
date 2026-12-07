@@ -1,0 +1,24 @@
+{
+  "name": "我的软件源",
+  "message": "欢迎使用\n\n这里放我自己整理的软件。\n有问题直接找我。",
+  "identifier": "com.yourname.source",
+  "sourceURL": "https://roonhoon.github.io/appsource/source.json",
+  "sourceicon": "https://roonhoon.github.io/appsource/icon.png",
+  "payURL": "",
+  "unlockURL": "",
+  "apps": [
+    {
+      "name": "示例应用",
+      "type": 0,
+      "version": "1.0.0",
+      "versionDate": "2026-12-07T12:00:00+08:00",
+      "versionDescription": "第一行介绍\n第二行介绍\n第三行介绍",
+      "lock": "0",
+      "downloadURL": "https://roonhoon.github.io/appsource/ipa/示例应用.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://roonhoon.github.io/appsource/icon/示例应用.png",
+      "tintColor": "#3B82F6",
+      "size": "10485760"
+    }
+  ]
+}
